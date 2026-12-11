@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+*.log
+*.bak*
+*.WORKING-*
+*.WORKING-DO-NOT-TOUCH-*
+*.full-*
+hits_dumps/
+backups/
+candidates*.txt
+msh.txt
+proxy.txt
+*.zip

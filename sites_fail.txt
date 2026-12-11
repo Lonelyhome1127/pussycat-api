@@ -1,0 +1,95 @@
+bigtrain.com|{"status":"ERROR","message":"ERROR"}
+cooljewels.com|{"status":"ERROR","message":"ERROR"}
+e322f9-2.myshopify.com|{"status":"ERROR","message":"ERROR"}
+thesnackhut.net|{"status":"ERROR","message":"NO_PRODUCT (PRODUCTS.JSON EXPEC
+picmagnets.myshopify.com|{"status":"ERROR","message":"NO_PRODUCT (PRODUCTS.JSON 403)"
+piquantpost.com|
+kj169z-p1.myshopify.com|
+customda1.entertainment.com|
+abbey-and-izzie-designs.myshopify.com|
+lowderkingcakes.com|
+worldflagsdirect.com|
+lovelyhello.com|
+creativecraftychik.com|
+ami-production.myshopify.com|
+www.simplyelegantchaircovers.com|{"status":"ERROR","message":"NO_PRODUCT (PRODUCTS.JSON CANNO
+foragednfound.com|{"status":"ERROR","message":"ERROR"}
+la-colors.myshopify.com|
+somethingsweetwithoutwheat.net|
+nestria.org|{"status":"ERROR","message":"ERROR"}
+coloradohatcompany.com|
+oclean-official.myshopify.com|
+the-cleaning-house-lubbock.myshopify.com|
+shop.cassiesmallwood.com|
+christiancraftpaper.com|
+knick-knacksbyrochelle.myshopify.com|
+onestopcups.com|
+otgo.store|{"status":"ERROR","message":"NO_PRODUCT (PRODUCTS.JSON 503, 
+shopinc.co.uk|
+fly-tyers-dungeon.myshopify.com|
+earth-exotics.myshopify.com|
+shopmissa.myshopify.com|
+aede.myshopify.com|
+baileys-beads-5080.myshopify.com|
+rebbl.com|
+stumpthumpn.com|
+trexinks.com|
+leviosa-shades.myshopify.com|
+hannahinstyle.com|
+teadup.myshopify.com|
+embroidery-boutique.com|
+grocynet.myshopify.com|
+sweetpicepops.com|
+meadow-prints-more.myshopify.com|
+hometownseeds.com|
+coldieholdie.com|
+artsnrumours.myshopify.com|
+maxisaver.myshopify.com|
+kincandleco.com|
+grisellesjewels.com|{"status":"ERROR","message":"NO_PRODUCT (PRODUCTS.JSON 403)"
+stuffedpuffs.com|
+hairbowsuppliesetc.com|
+baileysbeads.com|
+customda3.entertainment.com|
+bold-bunny.myshopify.com|
+sorellaapothecary.myshopify.com|
+3-dm.com|
+itsprettypersonal.com|
+penningtonquilts.com|
+technogears.tlji.com|
+gosdm.org|
+paylessforretail.myshopify.com|
+indyvs.com|
+c3bros.com|
+3dpshift.com|
+real.myshopify.com|
+hairbow-supplies-etc.myshopify.com|
+promo-supplies.myshopify.com|
+colonialneedle.com|
+naturaldogcompany.ca|
+romina-rossa.myshopify.com|
+jewelry-box-inc.myshopify.com|
+campbell-pet-company.myshopify.com|
+stitchsupplyco.com|
+2aa9e8-2.myshopify.com|
+lunadabaytile.myshopify.com|
+intuitiv-enterprices-wholesale.myshopify.com|
+theplanthalo.com|
+batchandbox.com|
+sweet-kawaii-designs.myshopify.com|
+church-house-woodworks-rustic-weddings.myshopify.com|
+everydayplastics.com|
+sportek.com|
+broke-student-store.myshopify.com|
+dapperdesigns.store|
+smallcakesnewnan.com|
+shopcogentarts.com|
+bedazzlemepretty.com|
+simpsonjewelers.com|{"status":"ERROR","message":"NO_PRODUCT (NO VARIANT IN $0.10
+patchtripper.com|
+shop.lesserevil.com|
+blessedbutterfly.com|{"status":"ERROR","message":"NO_PRODUCT (NO VARIANT IN $0.10
+the-maker-hotel.myshopify.com|{"status":"ERROR","message":"NO_PRODUCT (NO PRODUCTS)"}
+ethought.com|
+b4fbf5-dc.myshopify.com|
+palateandplate.com|
